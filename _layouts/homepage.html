@@ -67,6 +67,10 @@
 
         <h1>{{ site.title }}</h1>
 
+        {% if site.title_zh %}
+        <div class="title-zh">{{ site.title_zh }}</div>
+        {% endif %}
+
         {% if site.position %}
         <position style="font-size:1.10rem;">{{ site.position }}</position>
         <br>
